@@ -2,8 +2,8 @@ class Navcd < Formula
   desc "Terminal file browser that takes your shell to the folder you end on"
   homepage "https://github.com/njaal0/CLIFileDirectory"
   url "https://github.com/njaal0/CLIFileDirectory.git",
-      tag:      "v0.3.0",
-      revision: "43dd0a7efb80f55075db52ca83054f83fce59a41"
+      tag:      "v0.4.0",
+      revision: "fb1de0320a55219e45f797c64e4b9dad5963a025"
   license "MIT"
   head "https://github.com/njaal0/CLIFileDirectory.git", branch: "main"
 
